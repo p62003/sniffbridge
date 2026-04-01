@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "sniffbridge"
+version = "0.1.0"
+description = "PID to sniff interface, solved. Classify process network paths for packet capture."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.8"
+authors = [
+    {name = "rj0217"},
+]
+keywords = [
+    "packet-capture", "sniffing", "npcap", "scapy", "network",
+    "pid", "process", "interface", "windows", "ctypes",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: System :: Networking :: Monitoring",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://github.com/rj0217/sniffbridge"
+Issues = "https://github.com/rj0217/sniffbridge/issues"
+
+[tool.setuptools.packages.find]
+include = ["sniffbridge*"]
